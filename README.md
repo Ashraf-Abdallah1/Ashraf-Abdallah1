@@ -21,17 +21,17 @@ Het aanwezigheidssysteem van Scalda, gebouwd met een team van zes. Studenten che
 
 `Java` `Struts` `Hibernate` `MySQL` `JavaScript`
 
-*Privé: de code is van de school en mag niet openbaar gemaakt worden.*
+*Prive: de code is van de school en mag niet openbaar gemaakt worden.*
 
 ### STE Werkmiddelwijzer: nu in ontwikkeling
 Een webapplicatie die werkvoorbereiders in de bouw laat kiezen tussen werkmiddelen zoals steigers en hoogwerkers. Je voert de situatie in en krijgt een onderbouwde vergelijking op geschiktheid, doorlooptijd, kosten en valrisico, inclusief rapportage als pdf.
 
 `React` `Node.js` `Express` `PostgreSQL`
 
-*Privé: nog in ontwikkeling en mag nog niet openbaar gemaakt worden.*
+*Prive: nog in ontwikkeling en mag nog niet openbaar gemaakt worden.*
 
 ### [Space Taxi](https://github.com/Ashraf-Abdallah1/space-taxi)
-Een educatief spel over het zonnestelsel, volledig objectgeoriënteerd en zonder game-engine. Eigen game loop, eigen scenes, eigen collision checks. Ik bouwde de basisklassen, de speler, het tweede level en de vragenflow.
+Een educatief spel over het zonnestelsel, volledig objectgeoriënteerd en zonder game-engine. Eigen game loop, eigen scenes, eigen collision checks.
 
 `TypeScript` `HTML5 Canvas`
 

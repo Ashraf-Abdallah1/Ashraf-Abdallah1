@@ -2,7 +2,7 @@
 
 **Developer die dingen afmaakt. En zorgt dat ze gebruikt worden.**
 
-Software die ik heb meegebouwd draait vandaag op alle Scalda-locaties in Zeeland. Mijn propedeuse HBO-ICT aan de HZ haalde ik cum laude, bovenop een afgeronde mbo-4-opleiding Software Developer. Ik ben eerstejaars af, maar ik programmeer al jaren.
+Software die ik heb meegebouwd draait vandaag op alle Scalda locaties in Zeeland. Mijn propedeuse HBO-ICT aan de HZ haalde ik cum laude, bovenop een afgeronde mbo 4 opleiding Software Developer. Ik ben eerstejaars af, maar ik programmeer al jaren.
 
 Geef me een probleem en ik bouw de oplossing: van database tot de knop waar de gebruiker op drukt.
 

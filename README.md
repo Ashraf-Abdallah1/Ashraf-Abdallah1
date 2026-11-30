@@ -11,7 +11,7 @@ Geef me een probleem en ik bouw de oplossing: van database tot de knop waar de g
 - **Full-stack bouwen.** Java, PHP, TypeScript en JavaScript aan de achterkant, React en gewoon goede HTML en CSS aan de voorkant.
 - **Begrijpen wat er onder de motorkap gebeurt.** Ik heb een MVC-applicatie gebouwd zonder Laravel of Symfony, juist om te snappen hoe routing, middleware en dependency injection echt werken.
 - **Code opleveren die blijft werken.** Unit- en integratietests, statische analyse en een CI-pipeline horen er bij mij gewoon bij.
-- **In een team trekken.** Scrum, pull requests, code reviews. In het Space Taxi-team stond ik bovenaan in commits.
+- **In een team trekken.** Scrum, pull requests, code reviews.
 - **Zelf deployen.** Docker, GitHub Actions, Railway, Vercel.
 
 ## Wat ik heb gebouwd
